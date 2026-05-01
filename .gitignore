@@ -1,0 +1,6 @@
+# Local-only files containing credentials
+ikuuu_qx.js
+
+# Python
+__pycache__/
+*.pyc
